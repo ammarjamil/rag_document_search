@@ -1,0 +1,20 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# File handling
+pypdf==4.2.0
+python-docx==1.1.2
+
+# Vector DB + embeddings
+chromadb==0.5.5
+sentence-transformers==3.0.1
+
+# Environment variables
+python-dotenv==1.0.1
+
+# LangChain + Groq integration
+langchain==0.2.14
+langchain-groq==0.1.4
+
+# Optional (for local development)
+requests>=2.31.0

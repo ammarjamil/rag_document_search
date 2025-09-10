@@ -1,0 +1,46 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env_doc
+# ---- OS-specific ----
+.DS_Store
+Thumbs.db
+
+# ---- IDEs / Editors ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Project-specific ----
+# Uploaded user files
+uploads/
+
+# ChromaDB persistence
+chroma_db/
+
+# Debug outputs
+response.txt
+prompt.txt
+
+# Environment variables
+.env
+
+# ---- Cache ----
+.cache/
+*.sqlite
+*.db
+
+# ---- Build / Distribution ----
+dist/
+build/
