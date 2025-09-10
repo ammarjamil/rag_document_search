@@ -6,7 +6,8 @@ pypdf==4.2.0
 python-docx==1.1.2
 
 # Vector DB + embeddings
-chromadb==0.5.5
+chromadb
+python-multipart
 sentence-transformers==3.0.1
 
 # Environment variables
